@@ -242,6 +242,7 @@
    ],
    "pages": [
     "display",
+    "lab",
     "lists",
     "navigation",
     "showcase",
@@ -2374,6 +2375,7 @@
     "controls.css",
     "data.css",
     "foundation.css",
+    "navigation.css",
     "overlays.css"
    ],
    "pages": [
@@ -3528,6 +3530,7 @@
    "pages": [
     "display",
     "evaluation",
+    "lab",
     "overlays",
     "workspace"
    ],
@@ -3897,7 +3900,8 @@
    ],
    "stylesheets": [
     "controls.css",
-    "data.css"
+    "data.css",
+    "navigation.css"
    ],
    "pages": [
     "*"
@@ -6808,6 +6812,7 @@
     "conversation-example",
     "dashboard",
     "display",
+    "lab",
     "overlays",
     "showcase",
     "workspace"
@@ -7494,10 +7499,12 @@
     "sg-splitview__side"
    ],
    "stylesheets": [
-    "layout.css"
+    "layout.css",
+    "navigation.css"
    ],
    "pages": [
     "display",
+    "lab",
     "workspace"
    ],
    "suites": [
